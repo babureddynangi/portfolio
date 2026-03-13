@@ -87,22 +87,22 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>FRONTEND</h3>
-              <h4>Building Interactive UIs</h4>
+              <h3>CLOUD COMPUTING</h3>
+              <h4>AWS Architecture & Migration</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                Steering strategic transitions to cloud environments. Expertise in
+                AWS infrastructure, systems management, and scalable cloud solutions.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Angular</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Material UI</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">AWS EC2</div>
+                <div className="what-tags">AWS S3</div>
+                <div className="what-tags">AWS Lambda</div>
+                <div className="what-tags">VPC & IAM</div>
+                <div className="what-tags">Cloud Migration</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">Linux</div>
+                <div className="what-tags">Agile/Scrum</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +126,22 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>BIG DATA</h3>
+              <h4>Data Processing & Analytics</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Designing robust big data pipelines and distributed processing systems.
+                Expertise in handling large-scale data with Hadoop ecosystems.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">NestJS</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Microservices</div>
+                <div className="what-tags">Hadoop</div>
+                <div className="what-tags">PySpark</div>
                 <div className="what-tags">Python</div>
+                <div className="what-tags">SQL</div>
+                <div className="what-tags">Data Pipelines</div>
+                <div className="what-tags">ETL</div>
+                <div className="what-tags">Data Warehousing</div>
+                <div className="what-tags">Analytics</div>
               </div>
               <div className="what-arrow"></div>
             </div>

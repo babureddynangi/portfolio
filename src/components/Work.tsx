@@ -5,33 +5,33 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Solid Starters",
-    category: "Low-Code Platform",
-    tools: "Angular, Next.js, NestJS, MongoDB",
+    title: "Cloud Migration Strategy",
+    category: "AWS Cloud Infrastructure",
+    tools: "AWS EC2, S3, IAM, VPC, CloudFormation",
     image: "/images/Solidx.png",
   },
   {
-    title: "Radix",
-    category: "E-Commerce",
-    tools: "Angular, Next.js, NestJS, CMS",
+    title: "Data Pipeline Automation",
+    category: "Big Data Processing",
+    tools: "Hadoop, PySpark, Python, Airflow",
     image: "/images/radix.png",
   },
   {
-    title: "Bond Cancellation",
-    category: "Import-Export Automation",
-    tools: "Angular, Next.js, NestJS, Workflows",
+    title: "Enterprise Analytics",
+    category: "Data Warehousing",
+    tools: "SQL, Redshift, ETL Pipelines",
     image: "/images/bond.png",
   },
   {
-    title: "Sapphire",
-    category: "CRM Platform",
-    tools: "AngularJS, NestJS, PostgreSQL",
+    title: "Systems Integration",
+    category: "IT Strategy",
+    tools: "Agile, Jira, Enterprise Architecture",
     image: "/images/sapphire.png",
   },
   {
-    title: "Mpro",
-    category: "Insurance Platform",
-    tools: "React.js, Node.js, Microservices",
+    title: "Legacy to Cloud",
+    category: "Migration",
+    tools: "Docker, Linux, AWS, Microservices",
     image: "/images/Maxlife.png",
   },
 ];
