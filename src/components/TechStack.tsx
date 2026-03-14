@@ -13,14 +13,14 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/aws.png",
-  "/images/hadoop.png",
-  "/images/spark.png",
-  "/images/python.png",
-  "/images/sql.png",
-  "/images/agile.png",
-  "/images/linux.png",
-  "/images/docker.png",
+  "/images/emr.png",
+  "/images/s3.png",
+  "/images/sagemaker.png",
+  "/images/redshift.png",
+  "/images/glue.png",
+  "/images/athena.png",
+  "/images/kinesis.png",
+  "/images/lambda.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 

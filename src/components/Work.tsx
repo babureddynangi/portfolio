@@ -5,33 +5,33 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Cloud Migration Strategy",
-    category: "AWS Cloud Infrastructure",
-    tools: "AWS EC2, S3, IAM, VPC, CloudFormation",
+    title: "Cloud Data Platform",
+    category: "AWS Big Data",
+    tools: "Amazon EMR, S3, Redshift, AWS Glue",
     image: "/images/Solidx.png",
   },
   {
-    title: "Data Pipeline Automation",
-    category: "Big Data Processing",
-    tools: "Hadoop, PySpark, Python, Airflow",
+    title: "Real-Time Pipeline",
+    category: "Data Streaming",
+    tools: "Amazon Kinesis, AWS Lambda, DynamoDB",
     image: "/images/radix.png",
+  },
+  {
+    title: "MLOps Framework",
+    category: "Machine Learning",
+    tools: "AWS SageMaker, Python, Amazon Bedrock",
+    image: "/images/bond.png",
   },
   {
     title: "Enterprise Analytics",
     category: "Data Warehousing",
-    tools: "SQL, Redshift, ETL Pipelines",
-    image: "/images/bond.png",
-  },
-  {
-    title: "Systems Integration",
-    category: "IT Strategy",
-    tools: "Agile, Jira, Enterprise Architecture",
+    tools: "Amazon Redshift, Athena, QuickSight",
     image: "/images/sapphire.png",
   },
   {
-    title: "Legacy to Cloud",
-    category: "Migration",
-    tools: "Docker, Linux, AWS, Microservices",
+    title: "Serverless Architecture",
+    category: "Cloud Computing",
+    tools: "AWS Lambda, API Gateway, S3",
     image: "/images/Maxlife.png",
   },
 ];

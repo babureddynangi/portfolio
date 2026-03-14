@@ -87,21 +87,21 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>CLOUD COMPUTING</h3>
-              <h4>AWS Architecture & Migration</h4>
+              <h3>CLOUD & AI/ML</h3>
+              <h4>AWS Infrastructure & Services</h4>
               <p>
                 Steering strategic transitions to cloud environments. Expertise in
-                AWS infrastructure, systems management, and scalable cloud solutions.
+                AWS infrastructure, GenAI integration, and scalable cloud solutions.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">AWS EC2</div>
                 <div className="what-tags">AWS S3</div>
+                <div className="what-tags">AWS SageMaker</div>
                 <div className="what-tags">AWS Lambda</div>
+                <div className="what-tags">GenAI</div>
+                <div className="what-tags">Amazon Bedrock</div>
+                <div className="what-tags">Cloud Architecture</div>
                 <div className="what-tags">VPC & IAM</div>
-                <div className="what-tags">Cloud Migration</div>
-                <div className="what-tags">Docker</div>
-                <div className="what-tags">Linux</div>
                 <div className="what-tags">Agile/Scrum</div>
               </div>
               <div className="what-arrow"></div>
@@ -127,21 +127,21 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>BIG DATA</h3>
-              <h4>Data Processing & Analytics</h4>
+              <h4>Data Architecture & Analytics</h4>
               <p>
                 Designing robust big data pipelines and distributed processing systems.
-                Expertise in handling large-scale data with Hadoop ecosystems.
+                Expertise in handling large-scale data with AWS ecosystem.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Hadoop</div>
-                <div className="what-tags">PySpark</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">SQL</div>
+                <div className="what-tags">Amazon EMR</div>
+                <div className="what-tags">Amazon Redshift</div>
+                <div className="what-tags">AWS Glue</div>
+                <div className="what-tags">Amazon Athena</div>
+                <div className="what-tags">Amazon Kinesis</div>
+                <div className="what-tags">PySpark / Python</div>
                 <div className="what-tags">Data Pipelines</div>
                 <div className="what-tags">ETL</div>
-                <div className="what-tags">Data Warehousing</div>
-                <div className="what-tags">Analytics</div>
               </div>
               <div className="what-arrow"></div>
             </div>
