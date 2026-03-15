@@ -12,22 +12,26 @@ import {
 } from "@react-three/rapier";
 
 const textureLoader = new THREE.TextureLoader();
-const imageUrls = [
-  "/images/emr.png",
-  "/images/s3.png",
-  "/images/sagemaker.png",
-  "/images/redshift.png",
-  "/images/glue.png",
-  "/images/athena.png",
-  "/images/kinesis.png",
-  "/images/lambda.png",
+
+// AWS services stack
+const awsServices = [
+  { url: "/images/s3.png",        label: "S3" },
+  { url: "/images/lambda.png",    label: "Lambda" },
+  { url: "/images/sagemaker.png", label: "SageMaker" },
+  { url: "/images/redshift.png",  label: "Redshift" },
+  { url: "/images/glue.png",      label: "Glue" },
+  { url: "/images/athena.png",    label: "Athena" },
+  { url: "/images/kinesis.png",   label: "Kinesis" },
+  { url: "/images/emr.png",       label: "EMR" },
+  { url: "/images/aws.png",       label: "AWS" },
 ];
-const textures = imageUrls.map((url) => textureLoader.load(url));
+
+const textures = awsServices.map((s) => textureLoader.load(s.url));
 
 const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
 
-const spheres = [...Array(30)].map(() => ({
-  scale: [0.7, 1, 0.8, 1, 1][Math.floor(Math.random() * 5)],
+const spheres = [...Array(36)].map(() => ({
+  scale: [0.65, 0.85, 1, 1, 1.1][Math.floor(Math.random() * 5)],
 }));
 
 type SphereProps = {
@@ -158,17 +162,18 @@ const TechStack = () => {
           map: texture,
           emissive: "#ffffff",
           emissiveMap: texture,
-          emissiveIntensity: 0.3,
-          metalness: 0.5,
-          roughness: 1,
-          clearcoat: 0.1,
+          emissiveIntensity: 0.5,
+          metalness: 0.3,
+          roughness: 0.6,
+          clearcoat: 0.4,
+          clearcoatRoughness: 0.2,
         })
     );
   }, []);
 
   return (
     <div className="techstack">
-      <h2> My Techstack</h2>
+      <h2>AWS Cloud Stack</h2>
 
       <Canvas
         shadows
@@ -204,7 +209,7 @@ const TechStack = () => {
           environmentRotation={[0, 4, 2]}
         />
         <EffectComposer enableNormalPass={false}>
-          <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
+          <N8AO color="#020f1f" aoRadius={2} intensity={1.15} />
         </EffectComposer>
       </Canvas>
     </div>

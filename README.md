@@ -1,16 +1,43 @@
-# My Portfolio Wesbite - Overview 🚀
+# Nangi Babu Reddy — Portfolio
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+Personal portfolio website for **Nangi Babu Reddy**, AWS Cloud Migration Product Owner with 13+ years of enterprise delivery experience.
 
-## Instructions 🛠️
+![Portfolio Preview](public/images/preview.png)
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+## About
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+This portfolio showcases cloud migration strategy, AWS-native platform modernization, AI/ML enablement with SageMaker, and enterprise data product ownership. Built with a cinematic 3D hero character, interactive AWS tech stack visualization, and smooth scroll-driven animations.
 
-![Portfolio-Preview](public/images/preview.png)
+## Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React 18, TypeScript, Vite |
+| 3D / WebGL | Three.js, React Three Fiber, React Three Drei, React Three Rapier |
+| Animation | GSAP (ScrollTrigger, timeline) |
+| Styling | Tailwind CSS, PostCSS |
+| Post-processing | @react-three/postprocessing (N8AO) |
+| Physics | Rapier (via @react-three/rapier) |
+
+## AWS Services Featured
+
+S3 · Lambda · SageMaker · Redshift · Glue · Athena · Kinesis · EMR
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+> **Note on GSAP plugins:** This project uses `gsap-trial` (club plugins in trial mode). Trial mode works locally but **cannot be used for production hosting**. To deploy, replace with licensed GSAP Club plugins — see [GSAP installation docs](https://gsap.com/docs/v3/Installation/).
+
+## Build
+
+```bash
+npm run build
+```
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+MIT — see [LICENSE](LICENSE).
